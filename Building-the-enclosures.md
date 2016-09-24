@@ -15,7 +15,7 @@ The panels were glued together using Acrylic Cement.
 
 ## Power enclosure
 
-The enclosure is a ready made black ABS Plastic Project Box measuring 4.7" x 4.7" x 2.2". Hole were cut out using a Dremel to allow for wires.
+The power enclosure is a ready made black ABS Plastic Project Box measuring 4.7" x 4.7" x 2.2". Hole were cut out using a Dremel to allow for wires.
 
 ![](./images/power-enclosure.jpg)
 ![](./images/power-enclosure-inside.jpg)
