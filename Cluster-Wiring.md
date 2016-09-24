@@ -8,4 +8,6 @@ To keep wires neat, they were cut to minimize size and wrapped in heat shrink tu
 ![](./images/heat-gun.png)
 ![](./images/heat-shrink-tubing.jpg)
 
+Rounded plug connectors were attached to keep the cluster components modular.
+
 ![](./images/plugs.jpg)
