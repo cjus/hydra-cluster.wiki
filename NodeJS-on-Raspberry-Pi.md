@@ -1,0 +1,12 @@
+On a Raspberry Pi 3 you can install NodeJS in a straightforward manner:
+
+```shell
+$ curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -
+$ sudo apt-get install -y nodejs
+```
+
+## Installing Node on a Raspberry Pi Zero
+
+The Pi Zero features an ArmV6 which means we can't use the NodeSource distribution we used for the Pi 3's.
+
+See [Setting up a Pi Zero](https://github.com/pnxtech/hydra-cluster/wiki/Setting-up-a-Pi-Zero) for step-by-step instructions.
