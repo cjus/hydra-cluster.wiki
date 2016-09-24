@@ -125,4 +125,4 @@ You can grant your Pi Zero Internet access over the USB connection by enabling I
 
 ## Next steps
 
-Now that you've configured your Pi Zero, learn how to [control an LED light](https://github.com/pnxtech/hydra-cluster/wiki/Pi-Zero-LED-demo). 
+Now that you've configured your Pi Zero, learn how to [control an LED light](https://github.com/cjus/hydra-cluster/wiki/Pi-Zero-LED-demo). 
