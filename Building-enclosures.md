@@ -13,7 +13,7 @@ The panels were glued together using Acrylic Cement.
 
 ![](./images/plexiglass-glue.png)
 
-I wound these video useful when learning to properly glue the panels:
+I found the following videos useful when learning to properly glue the panels:
 
 * https://www.youtube.com/watch?v=hT6Ow_cBTps
 * https://www.youtube.com/watch?v=P7OkCOlF7Ds
