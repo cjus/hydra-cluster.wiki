@@ -1,3 +1,5 @@
+> This how-to isn't really part of the Hydra Cluster but was included in a related presentation entitled [Node in small places](https://www.meetup.com/NYC-JavaScript-Flatiron/events/234120050/)
+
 This how-to discusses how to use a Raspberry Pi to control an LED light. If you haven't already setup your Pi Zero, see [Setting up a Pi Zero](https://github.com/cjus/hydra-cluster/wiki/Setting-up-a-Pi-Zero) for step by step instructions.
 
 ![](./images/ledboard.JPG)
