@@ -1,5 +1,10 @@
+## Cluster enclosure
+
 ![](./images/cluster-back.jpg)
 ![](./images/cluster-back-side.jpg)
+
+## Power enclosure
+
 ![](./images/power-enclosure.jpg)
 ![](./images/power-enclosure-inside.jpg)
 
