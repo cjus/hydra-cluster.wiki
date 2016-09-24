@@ -1,5 +1,5 @@
-![](./images/cluster-back)
-![](./images/cluster-back-side)
+![](./images/cluster-back.jpg)
+![](./images/cluster-back-side.jpg)
 ![](./images/power-enclosure.jpg)
 ![](./images/power-enclosure-inside.jpg)
 
