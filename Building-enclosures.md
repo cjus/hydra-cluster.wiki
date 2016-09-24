@@ -6,6 +6,8 @@ The cluster enclosure is constructed from Lexan Polycarbonate 12"x12" Sheets.
 ![](./images/cluster-back.jpg)
 ![](./images/cluster-back-side.jpg)
 
+> More images of the inside of the cluster can be found [here](https://github.com/cjus/hydra-cluster/wiki/Cluster-inside-images)
+
 Each panel was cut using a JigSaw and touched up using a Dremel.
 
 ![](./images/jigsaw.jpg)
