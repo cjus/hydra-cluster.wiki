@@ -1,4 +1,4 @@
-This how-to discusses how to use a Raspberry Pi to control an LED light. If you haven't already setup your Pi Zero, see [Setting up a Pi Zero](https://github.com/pnxtech/hydra-cluster/wiki/Setting-up-a-Pi-Zero) for step by step instructions.
+This how-to discusses how to use a Raspberry Pi to control an LED light. If you haven't already setup your Pi Zero, see [Setting up a Pi Zero](https://github.com/cjus/hydra-cluster/wiki/Setting-up-a-Pi-Zero) for step by step instructions.
 
 ![](./images/ledboard.JPG)
 
