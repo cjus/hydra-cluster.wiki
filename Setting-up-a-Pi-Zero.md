@@ -1,5 +1,7 @@
 The following instructions walk you through setting up a Raspberry Pi Zero using an Apple Mac. Check out [Andrew's blog](http://blog.gbaman.info/?p=791) for historical background information. This post is based on Andrew's "Setting up Pi Zero OTG - The quick way" and provides detailed before and after steps.
 
+![](./images/pizero.jpg)
+
 ## Installing Linux
 
 Visit the Raspberry Pi [download site](https://www.raspberrypi.org/downloads/raspbian) and grab a copy of Raspbian Jesse Lite. Unzip the resulting image file.
@@ -83,7 +85,7 @@ pi@raspberrypi:~ $
 ```
 
 > Note: although you can connect to your Pi Zero this doesn't mean the Pi Zero is now able to connect to the Internet. You merely have a connection from your PC to the Pi Zero. This allows you to connect and configure the Pi Zero. To install Node we have to download it on our PC and SCP it to the Pi.
- 
+
 ## Installing NodeJS on Raspberry Pi Zero
 
 The Pi Zero features an ArmV6 which means we have to download the correct precompiled version of Node.
@@ -125,4 +127,4 @@ You can grant your Pi Zero Internet access over the USB connection by enabling I
 
 ## Next steps
 
-Now that you've configured your Pi Zero, learn how to [control an LED light](https://github.com/cjus/hydra-cluster/wiki/Pi-Zero-LED-demo). 
+Now that you've configured your Pi Zero, learn how to [control an LED light](https://github.com/cjus/hydra-cluster/wiki/Pi-Zero-LED-demo).
