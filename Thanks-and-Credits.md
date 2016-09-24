@@ -1,6 +1,5 @@
 The Hydra Cluster was made possible by the support of several individuals:
 
-* Flywheel Sports and Michael Burlando - For providing me a great place to call my work home and for allowing me to work on the Hydra suite of packages used in our internal and customer facing products.
 * Karla Justiniano - My wife who both puts up with and supports my crazy ideas. Karla helped with some of the soldering work and was instrumental in the design of the cluster enclosure and component layout.
 * Alex Pena - For electronics know-how and related brainstorming.
 
