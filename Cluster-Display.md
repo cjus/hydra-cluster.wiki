@@ -1,7 +1,8 @@
 A TFT LCD is used to used to display cluster stats.
 
 ![](./images/tft35lcd.jpg)
-[](./images/lcd-cluster.jpg)
+
+![](./images/lcd-cluster.jpg)
 
 ## Setup
 
