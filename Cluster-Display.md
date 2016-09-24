@@ -57,7 +57,7 @@ fi
 
 ## Automatically running a program on boot
 
-When the Pi with the LCD is powered on it should display a monitoring program on the display. To do this edit you the `.bashrc` file.
+When the Pi with the LCD is powered on it should display a monitoring program on the display. To do this edit your `.bashrc` file.
 
 ```shell
 $ vi ~/.bashrc
