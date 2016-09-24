@@ -14,7 +14,7 @@ Rounded plug connectors were attached to keep the cluster components modular.
 
 ## Computer wiring
 
-Power to the computers is delivered over flat Micro USB sync cables from a powered 6 port USB charging hub. The computers are networked together using flat 6-inch Ethernet patch cables connected to a small 5 port network switch. I have a preference for flat cables, but can certainly use rounded cables.
+Power to the computers is delivered over flat Micro USB sync cables from a powered 6 port USB charging hub. The computers are networked together using flat 6-inch Ethernet patch cables connected to a small 5 port network switch. I have a preference for flat cables, but you can certainly use rounded cables.
 
 ![](./images/micro-usb-cables.jpg)
 ![](./images/flat-ethernet.jpg)
