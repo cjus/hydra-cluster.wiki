@@ -9,6 +9,10 @@ Each panel was cut using a JigSaw and touched up using a Dremel.
 
 ![](./images/jigsaw.jpg)
 
+The panels were glued together using Acrylic Cement.
+
+![](./images/plexiglass-glue.png)
+
 ## Power enclosure
 
 The enclosure is a ready made black ABS Plastic Project Box measuring 4.7" x 4.7" x 2.2". Hole were cut out using a Dremel to allow for wires.
