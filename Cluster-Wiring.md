@@ -16,5 +16,5 @@ Rounded plug connectors were attached to keep the cluster components modular.
 
 Power to the computers is delivered over flat Micro USB sync cables from a powered USB hub. The computers are networked together using 6-inch CAT6 flat Ethernet patch cables.
 
-![](./images/micro-usb-cabels.jpg)
+![](./images/micro-usb-cables.jpg)
 ![](./images/flat-ethernet.jpg)
