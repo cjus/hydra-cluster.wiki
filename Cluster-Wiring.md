@@ -11,3 +11,8 @@ To keep wires neat, they were cut to minimize size and wrapped in heat shrink tu
 Rounded plug connectors were attached to keep the cluster components modular.
 
 ![](./images/plugs.jpg)
+
+## Computer wiring
+
+Power to the computers is delivered over flat Micro USB sync cables from a powered USB hub. The computers are networked together using 6-inch CAT6 flat Ethernet patch cables.
+
