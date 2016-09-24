@@ -2,6 +2,7 @@
 
 The cluster enclosure is constructed from Lexan Polycarbonate 12"x12" Sheets.
 
+![](./images/plastic-cluster-enclosure.jpg)
 ![](./images/cluster-back.jpg)
 ![](./images/cluster-back-side.jpg)
 
