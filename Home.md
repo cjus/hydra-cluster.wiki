@@ -1,6 +1,6 @@
 Welcome to the hydra-cluster wiki!
 
-> THIS REPO IS UNDER DEVELOPMENT. SOURCE CODE FOR THE SOFTWARE RUNNING ON THE CLUSTER WILL BE RELEASED AS IT'S COMPLETED.
+> This repo is under development. Source code for this project will be released once it's completed.
 
 Hydra cluster is a low cost compute cluster built in JavaScript and running under NodeJS instances. The Hydra microservice library is used to facilitate communication among the hosted computers.
 
