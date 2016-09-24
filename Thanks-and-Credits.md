@@ -2,6 +2,7 @@ The Hydra Cluster was made possible by the support of several individuals:
 
 * Karla Justiniano - My wife who both puts up with and supports my crazy ideas. Karla helped with some of the soldering work and was instrumental in the design of the cluster enclosure and component layout.
 * Alex Pena - For electronics know-how and related brainstorming.
+* The many YouTubers and Bloggers who shared their own how-tos!
 
 ## Operation Raspberry Pi
 
@@ -15,4 +16,3 @@ The acquisition of 8 Raspberry Pi's Zero's during operation Raspberry Pi. The ba
 ![](./images/operation-pi.jpg)
 
 > Our deepest apologies to those who may have missed getting a Pi Zero at that time.
-
