@@ -3,6 +3,7 @@ The wiring for the cluster was a primary concern. The goal was to minimize the a
 ![](./images/customwiring.jpg)
 
 To keep wires neat, they were cut to minimize size and wrapped in heat shrink tubing using a heat gun.
+Severed wires were reconnected and soldered before wrapping in heat shrink tubing.
 
 ![](./images/wire-wrap.jpg)
 ![](./images/heat-gun.png)
