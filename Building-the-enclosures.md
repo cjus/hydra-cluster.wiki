@@ -13,6 +13,11 @@ The panels were glued together using Acrylic Cement.
 
 ![](./images/plexiglass-glue.png)
 
+I wound these video useful when learning to properly glue the panels:
+
+* https://www.youtube.com/watch?v=hT6Ow_cBTps
+* https://www.youtube.com/watch?v=P7OkCOlF7Ds
+
 ## Power enclosure
 
 The power enclosure is a ready made black ABS Plastic Project Box measuring 4.7" x 4.7" x 2.2". Hole were cut out using a Dremel to allow for wires.
@@ -20,7 +25,4 @@ The power enclosure is a ready made black ABS Plastic Project Box measuring 4.7"
 ![](./images/power-enclosure.jpg)
 ![](./images/power-enclosure-inside.jpg)
 
-How to glue Acrylic:
 
-* https://www.youtube.com/watch?v=hT6Ow_cBTps
-* https://www.youtube.com/watch?v=P7OkCOlF7Ds
