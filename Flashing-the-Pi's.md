@@ -6,8 +6,8 @@ Each installation was modified to support both DHCP and static networking. Addit
 
 See these pages for more information:
 
-* [Networking](https://github.com/pnxtech/hydra-cluster/wiki/Networking)
-* [NodeJS on Raspberry Pi](https://github.com/pnxtech/hydra-cluster/wiki/NodeJS-on-Raspberry-Pi)
+* [Networking](https://github.com/cjus/hydra-cluster/wiki/Networking)
+* [NodeJS on Raspberry Pi](https://github.com/cjus/hydra-cluster/wiki/NodeJS-on-Raspberry-Pi)
 
 
 
