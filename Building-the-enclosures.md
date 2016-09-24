@@ -1,7 +1,13 @@
 ## Cluster enclosure
 
+The cluster enclosure is constructed from Lexan Polycarbonate 12"x12" Sheets.
+
 ![](./images/cluster-back.jpg)
 ![](./images/cluster-back-side.jpg)
+
+Each panel was cut using a JigSaw and touched up using a Dremel.
+
+![](./images/jigsaw.jpg)
 
 ## Power enclosure
 
