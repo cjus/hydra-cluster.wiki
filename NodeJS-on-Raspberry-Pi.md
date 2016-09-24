@@ -9,4 +9,4 @@ $ sudo apt-get install -y nodejs
 
 The Pi Zero features an ArmV6 which means we can't use the NodeSource distribution we used for the Pi 3's.
 
-See [Setting up a Pi Zero](https://github.com/pnxtech/hydra-cluster/wiki/Setting-up-a-Pi-Zero) for step-by-step instructions.
+See [Setting up a Pi Zero](https://github.com/cjus/hydra-cluster/wiki/Setting-up-a-Pi-Zero) for step-by-step instructions.
