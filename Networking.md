@@ -7,6 +7,8 @@ $ cd /etc/network
 $ sudo vi interfaces
 ```
 
+> The 192.168.1.x space is used in this doc because that's the network address scheme for my home network. Yours may differ.
+
 ```
 auto eth0
 iface eth0 inet static
