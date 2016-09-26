@@ -102,7 +102,7 @@ $ sudo cp interfaces.dhcp interfaces
 
 ### Pi Zeros Setup
 
-Each Pi Zero need to be updated to create a secondary network interface to provide a static IP. A hat tip to Ken Darker for his [excellent post](https://www.kendarker.com/2016/06/29/cluster-hat-goodness).
+Each Pi Zero needs to be updated to create a secondary network interface to provide a static IP. A hat tip to Ken Darker for his [excellent post](https://www.kendarker.com/2016/06/29/cluster-hat-goodness).
 
 ```shell
 $ cd /etc/network
