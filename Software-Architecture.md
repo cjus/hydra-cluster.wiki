@@ -2,7 +2,7 @@ One Pi 3 is used to host a local instance of Redis and a node webapp, called the
 
 Each computer is running Raspbian Jesse lite and NodeJS 6.x. The remaining 10 cores are running Hydra on each core.
 
-The web-based MCP program allows for the display and monitoring of the cluster. it also allows for job submissions via a built in editor or file upload.
+The web-based MCP program allows for the display and monitoring of the cluster, it also allows for job submissions via a built in editor or file upload.
 
 ## Cast of players
 
