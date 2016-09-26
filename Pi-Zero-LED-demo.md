@@ -29,7 +29,7 @@ $ make
 $ sudo make install
 ```
 
-Next create an led-demo project folder and install the `pi-blaster.js` package, so we can control the daemon via Node.js
+Next create an led-demo project folder and install the `pi-blaster.js` package so we can control the daemon via Node.js
 
 ```shell
 $ mkdir led-demo
