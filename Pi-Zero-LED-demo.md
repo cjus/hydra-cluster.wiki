@@ -4,11 +4,11 @@ This how-to discusses how to use a Raspberry Pi to control an LED light. If you 
 
 ![](./images/ledboard.JPG)
 
-The wiring is as basic as it gets. The ground has a 220 Ohm resister leading to the LED anode terminal, and the power from pin 4 is connected to the cathode terminal.
+The wiring is as basic as it gets. The ground has a 220 Ohm resistor leading to the LED anode terminal, and the power from pin 4 is connected to the cathode terminal.
 
 ![](./images/ledboard-wiring.png)
 
-This demo uses a node package called [pi-blaster](https://github.com/sarfata/pi-blaster) to assist in controlling an LED light state and brightness. The pi-blaster repo offers several ways to install pi-blaster, but I opted to pull the code down and build it manually. Largely because at the time of this writing there was a problem using a straight NPM install.
+This demo uses a node package called [pi-blaster](https://github.com/sarfata/pi-blaster) to assist in controlling an LED light state and brightness. The pi-blaster repo offers several ways to install pi-blaster, but I opted to pull the code down and build it manually, largely because at the time of this writing there was a problem using a straight NPM install.
 
 SSH into your Raspberry Pi:
 
@@ -29,7 +29,7 @@ $ make
 $ sudo make install
 ```
 
-Next create a led-demo project folder and install the `pi-blaster.js` package, so we can control the daemon via Node.js
+Next create an led-demo project folder and install the `pi-blaster.js` package, so we can control the daemon via Node.js
 
 ```shell
 $ mkdir led-demo
