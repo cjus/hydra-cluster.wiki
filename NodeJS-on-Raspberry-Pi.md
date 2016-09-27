@@ -5,6 +5,15 @@ $ curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -
 $ sudo apt-get install -y nodejs
 ```
 
+You can also install from the node site:
+
+```shell
+$ wget https://nodejs.org/dist/v6.6.0/node-v6.6.0-linux-armv7l.tar.xz
+$ tar -xvf node-v6.6.0-linux-armv7l.tar.xz
+$ cd node-v6.6.0-linux-arm64
+$ sudo cp * /usr/bin
+```
+
 ## Installing Node on a Raspberry Pi Zero
 
 The Pi Zero features an ArmV6 which means we can't use the NodeSource distribution we used for the Pi 3's.
