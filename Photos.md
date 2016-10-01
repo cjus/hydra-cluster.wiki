@@ -12,4 +12,3 @@ Hydra Cluster Photos
 
 ![](./images/lighting-test.jpg)
 
-![](./images/temp-mon-completed.jpg)
