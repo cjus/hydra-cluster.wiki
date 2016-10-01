@@ -1,6 +1,6 @@
 Hydra Cluster Photos
 
-These photos are of the Hydra Cluster prototype. I'm designing a new enclosure which will be unveiled in November.
+These photos are of the Hydra Cluster prototype. Hydra Cluster is a 16-core compute cluster built using Raspberry Pis.
 
 ![](https://github.com/cjus/hydra-cluster/wiki/images/hydra-cluster-night.jpg)
 
