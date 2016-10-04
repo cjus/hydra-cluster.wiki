@@ -1,6 +1,6 @@
 This document describes specifications for the construction of a plexiglass box and laser cut parts. 
 
-[SVG project files](./files.zip) created using Inkscape is provided for the construction of a plexiglass box and other parts. All parts are expected to be cut from 8.5”x11” plexiglass sheets, and glued to form a box with one panel which will not be glued – because that opening is where other objects will be inserted into the box.
+[SVG project files](./files.zip) created using Inkscape is provided for the construction of a plexiglass box and other parts. All parts are expected to be cut from "clear" 8.5”x11” plexiglass sheets, and glued to form a box with one panel which will not be glued – because that opening is where other objects will be inserted into the box.
 
 The SVG files include red hairline width lines to indicate cut areas. The assumption is that those lines will be cut by a laser. One of the files (box-left-panel-1.4.svg) includes a black image which should be laser etched.
 
