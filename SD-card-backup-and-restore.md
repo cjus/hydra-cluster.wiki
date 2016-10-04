@@ -34,3 +34,7 @@ Write the backup onto the disk:
 ```shell
 $ sudo dd if=./backup-image.dmg of=/dev/disk2
 ```
+
+## Checking progress
+
+The above operations can take a while to complete. You can press `Ctrl-T` to send a SIGINFO signal which will cause DD to display it's current status.
