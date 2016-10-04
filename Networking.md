@@ -7,15 +7,17 @@ $ cd /etc/network
 $ sudo vi interfaces
 ```
 
+> The 192.168.1.x space is used in this doc because that's the network address scheme for my home network. Yours may differ.
+
 ```
 auto eth0
 iface eth0 inet static
-  address 192.168.0.101
+  address 192.168.1.11
   netmask 255.255.255.0
-  gateway 192.168.0.1
+  gateway 192.168.1.1
 ```
 
-> The 192.168.0.101 address above should be different for each Pi.
+> The 192.168.1.11 address above should be different for each Pi.
 
 Next disable DHCPCD and switch to Debian networking:
 
@@ -33,20 +35,20 @@ You can connect (ssh) to each Pi in the cluster by using ad hoc networking on yo
 Then you can `ssh` into each Pi:
 
 ```shell
-$ ssh pi@192.168.0.101
+$ ssh pi@192.168.1.11
 ```
 
 ## Computers
 
 | Node | Use | IP
 | --- | --- | --- |
-| 00 | Redis | 192.168.0.100 |
-| 01 | Monitor | 192.168.0.101 |
-| 02 | CluterHat | 192.168.0.102 |
-| 03 | Nano 1 | 192.168.0.103 |
-| 04 | Nano 2 | 192.168.0.104 |
-| 05 | Nano 3 | 192.168.0.105 |
-| 06 | Nano 4 | 192.168.0.106 |
+| 00 | Redis | 192.168.1.10 |
+| 01 | Monitor | 192.168.1.11 |
+| 02 | ClusterHat | 192.168.1.12 |
+| 03 | Nano 1 | 192.168.1.13 |
+| 04 | Nano 2 | 192.168.1.14 |
+| 05 | Nano 3 | 192.168.1.15 |
+| 06 | Nano 4 | 192.168.1.16 |
 
 ## ClusterHat Setup
 
@@ -78,10 +80,12 @@ iface br0 inet static
   bridge_stp off
   bridge_waitport 0
   bridge_fd 0
-  address 192.168.0.102
-  broadcast 192.168.0.255
+  address 192.168.1.12
+  broadcast 192.168.1.255
   netmask 255.255.255.0
-  gateway 192.168.0.1
+  network 102.168.1.0
+  gateway 192.168.1.1
+  dns-nameservers 8.8.8.8 8.8.4.4
 ```
 
 To switch between DHCP and Static I just do:
@@ -98,7 +102,7 @@ $ sudo cp interfaces.dhcp interfaces
 
 ### Pi Zeros Setup
 
-Each Pi Zero need to be updated to create a secondary network interface to provide a static IP. A hat tip to Ken Darker for his [excellent post](https://www.kendarker.com/2016/06/29/cluster-hat-goodness).
+Each Pi Zero needs to be updated to create a secondary network interface to provide a static IP. A hat tip to Ken Darker for his [excellent post](https://www.kendarker.com/2016/06/29/cluster-hat-goodness).
 
 ```shell
 $ cd /etc/network
@@ -111,10 +115,10 @@ Append:
 auto usb0:0
 allow-hotplug usb0:0
 iface usb0:0 inet static
-  address 192.168.0.103
+  address 192.168.1.13
   netmask 255.255.255.0
-  network 192.168.0.0
-  broadcast 192.168.0.255
+  network 192.168.1.0
+  broadcast 192.168.1.255
 ```
 
 > Increment above address for each new node.

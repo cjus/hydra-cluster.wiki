@@ -32,7 +32,7 @@ Write the Raspbian Jesse lite image onto the SD card:
 $ sudo dd if=./2016-05-27-raspbian-jessie-lite.img of=/dev/disk2
 ```
 
-> This is time consuming and may take a 15 minutes to a half hour to complete.
+> This is time consuming and may take 15 minutes to a half hour to complete.
 
 ## Updating the disk image for networking over USB
 
@@ -41,7 +41,7 @@ The flashed Raspbian image contains a FAT disk partition containing boot files y
 
 ![](images/raspbian-flash.png)
 
-You'll need to modified two files:
+You'll need to modify two files:
 
 * Edit config.txt by appending `dtoverlay=dwc2` to the end of the file and saving it.
 * Edit cmdline.txt by inserting `modules-load=dwc2,g_ether` after rootwait. Make sure that the file only contains a single line with no newlines.
@@ -84,7 +84,7 @@ permitted by applicable law.
 pi@raspberrypi:~ $
 ```
 
-> Note: although you can connect to your Pi Zero this doesn't mean the Pi Zero is now able to connect to the Internet. You merely have a connection from your PC to the Pi Zero. This allows you to connect and configure the Pi Zero. To install Node we have to download it on our PC and SCP it to the Pi.
+> Note: although you can connect to your Pi Zero this doesn't mean the Pi Zero is now able to connect to the Internet. You merely have a connection from your PC to the Pi Zero. This allows you to connect and configure the Pi Zero. To install Node you have to download it on your PC and SCP it to the Pi.
 
 ## Installing NodeJS on Raspberry Pi Zero
 
