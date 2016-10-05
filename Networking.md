@@ -1,5 +1,36 @@
 > IMPORTANT: This section provides networking tips for configuring the cluster's two Pi 3s - it does not apply to the configuration for the third Pi 3 which is acting as a controller for the four Pi Zeros using a ClusterHat. That configuration follows.
 
+When you first setup a Raspberry Pi (after flashing the SD card) you should it directly to your router directly using an Ethernet cable.
+
+After starting the PI you should be able to find it by `ping raspberrypi.local` to see at what IP address it resolves.
+
+```shell
+$ ping raspberrypi.local
+PING raspberrypi.local (192.168.1.218): 56 data bytes
+64 bytes from 192.168.1.218: icmp_seq=0 ttl=64 time=3.997 ms
+64 bytes from 192.168.1.218: icmp_seq=1 ttl=64 time=2.178 ms
+```
+
+You can then ssh into your Pi using the default `pi/raspbrerry` credentials.
+
+```shell
+┗━➤ ssh pi@192.168.1.218
+The authenticity of host '192.168.1.218 (192.168.1.218)' can't be established.
+ECDSA key fingerprint is SHA256:ZLF6F2E8NXVupKxtYaAYm5YFi84xFQYLMsN5XGDkLXk.
+Are you sure you want to continue connecting (yes/no)? yes
+Warning: Permanently added '192.168.1.218' (ECDSA) to the list of known hosts.
+pi@192.168.1.218's password:
+
+The programs included with the Debian GNU/Linux system are free software;
+the exact distribution terms for each program are described in the
+individual files in /usr/share/doc/*/copyright.
+
+Debian GNU/Linux comes with ABSOLUTELY NO WARRANTY, to the extent
+permitted by applicable law.
+pi@raspberrypi:~ $
+```
+
+You're now ready to reconfigure the networking settings.
 Use standard Debian networking. This will provide static IP addresses for each cluster node.
 
 ```shell
