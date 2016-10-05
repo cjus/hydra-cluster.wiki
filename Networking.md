@@ -14,7 +14,7 @@ PING raspberrypi.local (192.168.1.218): 56 data bytes
 You can then ssh into your Pi using the default `pi/raspbrerry` credentials.
 
 ```shell
-┗━➤ ssh pi@192.168.1.218
+$ ssh pi@192.168.1.218
 The authenticity of host '192.168.1.218 (192.168.1.218)' can't be established.
 ECDSA key fingerprint is SHA256:ZLF6F2E8NXVupKxtYaAYm5YFi84xFQYLMsN5XGDkLXk.
 Are you sure you want to continue connecting (yes/no)? yes
