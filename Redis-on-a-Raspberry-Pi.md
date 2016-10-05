@@ -1,6 +1,4 @@
 
-> WIP - section, updated instructions to follow
-
 ```shell
 $ sudo apt-get update
 $ sudo apt-get install redis-server
