@@ -2,7 +2,7 @@ After configuring your Pis you're going to want to backup the modified SD's!
 
 Here are instructions for Mac users:
 
-## Backup
+## Backup disk image
 Find out where the SD card is mounted:
 
 ```shell
@@ -15,7 +15,7 @@ Back from mount point to disk image:
 $ sudo dd if=/dev/disk2 of=./backup-image.dmg
 ```
 
-## Restore
+## Flash a disk image
 
 Find out where the SD card is mounted:
 
