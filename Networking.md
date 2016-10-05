@@ -40,6 +40,8 @@ $ sudo vi interfaces
 
 > The 192.168.1.x space is used in this doc because that's the network address scheme for my home network. Yours may differ.
 
+Change the line that reads: `iface eth0 inet manual` to:
+
 ```
 auto eth0
 iface eth0 inet static
