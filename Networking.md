@@ -31,7 +31,10 @@ pi@raspberrypi:~ $
 ```
 
 You're now ready to reconfigure the networking settings.
-Use standard Debian networking. This will provide static IP addresses for each cluster node.
+
+> However, don't forget to configure your Pi by at least changing its default password.  Use `sudo raspi-config`.
+
+Next, we'll use standard Debian networking. This will provide static IP addresses for each cluster node.
 
 ```shell
 $ cd /etc/network
