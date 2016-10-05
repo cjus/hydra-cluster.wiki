@@ -122,7 +122,7 @@ iface br0 inet static
   address 192.168.1.12
   broadcast 192.168.1.255
   netmask 255.255.255.0
-  network 102.168.1.0
+  network 192.168.1.0
   gateway 192.168.1.1
   dns-nameservers 8.8.8.8 8.8.4.4
 ```
