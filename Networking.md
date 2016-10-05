@@ -59,6 +59,8 @@ $ sudo systemctl disable dhcpcd
 $ sudo systemctl enable networking
 ```
 
+Lastly, `sudo reboot` to apply the settings on the next restart.
+
 ## Ad hoc networking via a Mac
 
 You can connect (ssh) to each Pi in the cluster by using ad hoc networking on your computer.
