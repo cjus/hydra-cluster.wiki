@@ -29,7 +29,7 @@ $ diskutil unmountDisk /dev/disk2
 Write the Raspbian Jesse lite image onto the SD card:
 
 ```shell
-$ sudo dd if=./2016-05-27-raspbian-jessie-lite.img of=/dev/disk2
+$ sudo dd bs=1m if=./2016-05-27-raspbian-jessie-lite.img of=/dev/disk2
 ```
 
 > This is time consuming and may take 15 minutes to a half hour to complete.
