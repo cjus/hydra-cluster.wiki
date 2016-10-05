@@ -43,12 +43,12 @@ $ sudo vi interfaces
 ```
 auto eth0
 iface eth0 inet static
-  address 192.168.1.11
+  address 192.168.1.10
   netmask 255.255.255.0
   gateway 192.168.1.1
 ```
 
-> The 192.168.1.11 address above should be different for each Pi.
+> The 192.168.1.10 address above should be different for each Pi.
 
 Next disable DHCPCD and switch to Debian networking:
 
@@ -66,7 +66,7 @@ You can connect (ssh) to each Pi in the cluster by using ad hoc networking on yo
 Then you can `ssh` into each Pi:
 
 ```shell
-$ ssh pi@192.168.1.11
+$ ssh pi@192.168.1.10
 ```
 
 ## Computers
