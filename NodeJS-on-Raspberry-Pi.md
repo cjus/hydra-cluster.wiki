@@ -10,7 +10,7 @@ You can also install from the node site:
 ```shell
 $ wget https://nodejs.org/dist/v6.6.0/node-v6.6.0-linux-armv7l.tar.xz
 $ tar -xvf node-v6.6.0-linux-armv7l.tar.xz
-$ cd node-v6.6.0-linux-arm64
+$ cd node-v6.6.0-linux-armv7l/bin
 $ sudo cp * /usr/bin
 ```
 
