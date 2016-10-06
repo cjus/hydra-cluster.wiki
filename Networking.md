@@ -82,7 +82,7 @@ $ ssh pi@192.168.1.10
 | Node | Use | IP
 | --- | --- | --- |
 | 00 | Redis, Hydra-router, Hydra-mcp | 192.168.1.10 |
-| 01 | Monitor | 192.168.1.11 |
+| 01 | Monitor, constats | 192.168.1.11 |
 | 02 | ClusterHat | 192.168.1.12 |
 | 03 | Zero 1 | 192.168.1.13 |
 | 04 | Zero 2 | 192.168.1.14 |
