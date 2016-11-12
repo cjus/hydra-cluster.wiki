@@ -81,13 +81,13 @@ $ ssh pi@192.168.1.10
 
 | Node | Use | IP
 | --- | --- | --- |
-| 00 | Redis | 192.168.1.10 |
-| 01 | Monitor | 192.168.1.11 |
+| 00 | Redis, Hydra-router, Hydra-mcp | 192.168.1.10 |
+| 01 | Monitor, constats | 192.168.1.11 |
 | 02 | ClusterHat | 192.168.1.12 |
-| 03 | Nano 1 | 192.168.1.13 |
-| 04 | Nano 2 | 192.168.1.14 |
-| 05 | Nano 3 | 192.168.1.15 |
-| 06 | Nano 4 | 192.168.1.16 |
+| 03 | Zero 1 | 192.168.1.13 |
+| 04 | Zero 2 | 192.168.1.14 |
+| 05 | Zero 3 | 192.168.1.15 |
+| 06 | Zero 4, pilights | 192.168.1.16 |
 
 ## ClusterHat Setup
 
@@ -122,7 +122,7 @@ iface br0 inet static
   address 192.168.1.12
   broadcast 192.168.1.255
   netmask 255.255.255.0
-  network 102.168.1.0
+  network 192.168.1.0
   gateway 192.168.1.1
   dns-nameservers 8.8.8.8 8.8.4.4
 ```
