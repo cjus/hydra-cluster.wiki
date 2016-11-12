@@ -143,7 +143,7 @@ $ cd nodejs/
 $ mv ../node-v6.9.1-linux-armv6l.tar.xz .
 $ tar -xvf node-v6.9.1-linux-armv6l.tar.xz
 $ cd node-v6.9.1-linux-armv6l/
-$ sudo cp * /usr/local/bin
+$ sudo cp ./bin/* /usr/local/bin
 ```
 
 You should now have NodeJS installed!
