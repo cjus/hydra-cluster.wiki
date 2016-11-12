@@ -63,7 +63,7 @@ Next we need to access the "sharing" dialog from the Preferences screen.
 
 ![](images/pizero-network-00.png)
 
-In the "sharing" dialog we first select "RNDIS/Ethernet Gadget" (step "a") and then select the "Internet sharing" option on the left side (step "b").
+In the "sharing" dialog we first select "RNDIS/Ethernet Gadget" (step "a") and then select the "Internet sharing" option on the left side (step "b"). 
  
 ![](images/pizero-network-01.png)
 
@@ -71,18 +71,17 @@ In the "sharing" dialog we first select "RNDIS/Ethernet Gadget" (step "a") and t
 
 Now we're ready to boot our Pi Zero!
 
-Insert the MicroSD card into your Pi Zero and attach a micro USB cable to your Pi and your PC.  You'll want to connect to the **center-most** microUSB port.  That will power the Pi and boot the new disk image.
+Insert the MicroSD card into your Pi Zero and attach a micro USB cable to your Pi and your PC.  You'll want to connect to the **center-most** microUSB port. That will both power the Pi and allow us to access it via networking.
 
 It can take up to a minute and a half to boot and be recognized as `raspberrypi.local`
 
 ```shell
 $ ping raspberrypi.local
-PING raspberrypi.local (169.254.2.0): 56 data bytes
-Request timeout for icmp_seq 0
-64 bytes from 169.254.2.0: icmp_seq=1 ttl=64 time=0.588 ms
-64 bytes from 169.254.2.0: icmp_seq=2 ttl=64 time=0.651 ms
-64 bytes from 169.254.2.0: icmp_seq=3 ttl=64 time=0.576 ms
-64 bytes from 169.254.2.0: icmp_seq=4 ttl=64 time=0.626 ms
+PING raspberrypi.local (192.168.2.18): 56 data bytes
+64 bytes from 192.168.2.18: icmp_seq=0 ttl=64 time=0.365 ms
+64 bytes from 192.168.2.18: icmp_seq=1 ttl=64 time=0.370 ms
+64 bytes from 192.168.2.18: icmp_seq=2 ttl=64 time=0.566 ms
+64 bytes from 192.168.2.18: icmp_seq=3 ttl=64 time=0.507 ms
 ^C
 ```
 
@@ -105,15 +104,29 @@ permitted by applicable law.
 pi@raspberrypi:~ $
 ```
 
-> Note: although you can connect to your Pi Zero this doesn't mean the Pi Zero is now able to connect to the Internet. You merely have a connection from your PC to the Pi Zero. This allows you to connect and configure the Pi Zero. To install Node you have to download it on your PC and SCP it to the Pi.
+You should now be able to access the Internet from within the Pi. 
+
+```shell
+pi@raspberrypi:~ $ ping google.com
+PING google.com (172.217.5.14) 56(84) bytes of data.
+64 bytes from lga15s49-in-f14.1e100.net (172.217.5.14): icmp_seq=1 ttl=56 time=4.70 ms
+64 bytes from lga15s49-in-f14.1e100.net (172.217.5.14): icmp_seq=2 ttl=56 time=9.80 ms
+64 bytes from lga15s49-in-f14.1e100.net (172.217.5.14): icmp_seq=3 ttl=56 time=42.0 ms
+^C
+```
+
+> If this didn't work for you, make sure to check whether you've connect the microUSB cable to the **center-most** connection. Also review the steps above to ensure that you haven't missed a set. If it's still not working open up a [github issue](https://github.com/cjus/hydra-cluster/issues) and describe what you're seeing. 
 
 ## Installing NodeJS on Raspberry Pi Zero
 
+We're now ready to setup NodeJS!
+
 The Pi Zero features an ArmV6 which means we have to download the correct precompiled version of Node.
 
-On your PC download Node for Armv6. Load the following URL into your web browser: https://nodejs.org/dist/v6.5.0/node-v6.5.0-linux-armv6l.tar.xz and save the file.
+Head over to the NodeJS download site.
 
-Next copy the file to your Raspberry Pi:
+![](images/nodejs-link-copy.png)
+
 
 ```shell
 $ scp node-v6.5.0-linux-armv6l.tar.xz pi@raspberrypi.local:/home/pi
