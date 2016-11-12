@@ -50,6 +50,8 @@ Once complete, eject the microSD card and prepare to insert it into your Pi Zero
 
 ## Connecting to your Pi Zero
 
+Because the Pi Zero doesn't have built-in Ethernet or Wifi we need to connect it to a machine which can share its Internet access.
+
 ### Laptop setup
 The following instructions are Mac specific, however similar instructions can be found [here](http://www.circuitbasics.com/raspberry-pi-zero-ethernet-gadget/) for machines running Windows machines.
 
@@ -65,8 +67,9 @@ In the "sharing" dialog we first select "RNDIS/Ethernet Gadget" (step "a") and t
  
 ![](images/pizero-network-01.png)
 
-
 ### Boot time!
+
+Now we're ready to boot our Pi Zero!
 
 Insert the MicroSD card into your Pi Zero and attach a micro USB cable to your Pi and your PC.  You'll want to connect to the center microUSB port.  That will power the Pi and boot the new disk image.
 
