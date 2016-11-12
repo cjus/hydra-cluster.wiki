@@ -71,7 +71,7 @@ In the "sharing" dialog we first select "RNDIS/Ethernet Gadget" (step "a") and t
 
 Now we're ready to boot our Pi Zero!
 
-Insert the MicroSD card into your Pi Zero and attach a micro USB cable to your Pi and your PC.  You'll want to connect to the center microUSB port.  That will power the Pi and boot the new disk image.
+Insert the MicroSD card into your Pi Zero and attach a micro USB cable to your Pi and your PC.  You'll want to connect to the **center-most** microUSB port.  That will power the Pi and boot the new disk image.
 
 It can take up to a minute and a half to boot and be recognized as `raspberrypi.local`
 
