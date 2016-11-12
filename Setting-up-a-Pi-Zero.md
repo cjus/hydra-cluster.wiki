@@ -50,16 +50,15 @@ Once complete, eject the microSD card and prepare to insert it into your Pi Zero
 
 ## Connecting to your Pi Zero
 
-These instructions are Mac specific, similar steps can be found [here](http://www.circuitbasics.com/raspberry-pi-zero-ethernet-gadget/) for machines running Windows machines.
+These instructions are Mac specific, similar instructions can be found [here](http://www.circuitbasics.com/raspberry-pi-zero-ethernet-gadget/) for machines running Windows machines.
 
-Before we connect to the Pi Zero we'll need to setup wifi connection sharing on our laptop.
-In the System Preferences select "sharing". 
-![](images/pizero-network-00.png)
 
 
 ![](images/pizero-network-02.png)
 
 In the "sharing" dialog we first select the "RNDIS/Ethernet Gadget" option (labelled "a" in the following diagram) and then select "Internet Sharing" on the left (step "b")
+
+![](images/pizero-network-00.png)
 
 ![](images/pizero-network-01.png)
 
