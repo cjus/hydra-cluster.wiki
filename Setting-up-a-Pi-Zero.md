@@ -51,10 +51,18 @@ Once complete, eject the microSD card and prepare to insert it into your Pi Zero
 ## Connecting to your Pi Zero
 
 Before we connect to the Pi Zero we'll need to setup wifi connection sharing on our laptop.
-
+In the System Preferences select "sharing". 
 ![](images/pizero-network-00.png)
-![](images/pizero-network-01.png)
+
+
 ![](images/pizero-network-02.png)
+
+In the "sharing" dialog we first select the "RNDIS/Ethernet Gadget" option (labelled "a" in the following diagram) and then select "Internet Sharing" on the left (step "b")
+
+![](images/pizero-network-01.png)
+
+
+
 
 Insert the MicroSD card into your Pi Zero and attach a micro USB cable to your Pi and your PC.  You'll want to connect to the center microUSB port.  That will power the Pi and boot the new disk image.
 
