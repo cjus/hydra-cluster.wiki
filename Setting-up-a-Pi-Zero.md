@@ -127,7 +127,7 @@ Head over to the NodeJS download site.
 
 ![](images/nodejs-link-copy.png)
 
-You'll want to right click on the Linux Binaries "ARMv6" link and select "Copy Link Address". The copies link will be something like this: `https://nodejs.org/dist/v6.9.1/node-v6.9.1-linux-armv6l.tar.xz`
+You'll want to right click on the Linux Binaries "ARMv6" link and select "Copy Link Address". The link will be something like this: `https://nodejs.org/dist/v6.9.1/node-v6.9.1-linux-armv6l.tar.xz`
 
 We'll use the link to download NodeJS from within the Pi Zero.
 
