@@ -127,22 +127,23 @@ Head over to the NodeJS download site.
 
 ![](images/nodejs-link-copy.png)
 
+You'll want to right click on the Linux Binaries "ARMv6" link and select "Copy Link Address". The copies link will be something like this: `https://nodejs.org/dist/v6.9.1/node-v6.9.1-linux-armv6l.tar.xz`
+
+We'll use the link to download NodeJS from within the Pi Zero.
 
 ```shell
-$ scp node-v6.5.0-linux-armv6l.tar.xz pi@raspberrypi.local:/home/pi
-pi@raspberrypi.local's password:
-node-v6.5.0-linux-armv6l.tar.xz             100% 8127KB   7.9MB/s   00:01
+$ wget https://nodejs.org/dist/v6.9.1/node-v6.9.1-linux-armv6l.tar.xz
 ```
 
-SSH into your Pi and:
+Now let's install it.
 
 ```shell
 $ mkdir nodejs
 $ cd nodejs/
-$ mv ../node-v6.5.0-linux-armv6l.tar.xz .
-$ tar -xvf node-v6.5.0-linux-armv6l.tar.xz
-$ cd node-v6.5.0-linux-armv6l/
-$ sudo cp -R * /usr/local/
+$ mv ../node-v6.9.1-linux-armv6l.tar.xz .
+$ tar -xvf node-v6.9.1-linux-armv6l.tar.xz
+$ cd node-v6.9.1-linux-armv6l/
+$ sudo cp * /usr/local/bin
 ```
 
 You should now have NodeJS installed!
@@ -150,14 +151,8 @@ You should now have NodeJS installed!
 ```shell
 $ cd ~
 $ node --version
-v6.5.0
+v6.9.1
 ```
-
-## Granting your Pi Zero Internet access
-
-You can grant your Pi Zero Internet access over the USB connection by enabling Internet Sharing. Ensure that you have RNDIS/Ethernet Gadget selected and Internet Sharing is enabled. This is down below.
-
-![](images/InternetSharing.png)
 
 ## Next steps
 
