@@ -1,4 +1,4 @@
-The following instructions walk you through setting up a Raspberry Pi Zero using an Apple Mac. Check out [Andrew's blog](http://blog.gbaman.info/?p=791) for historical background information. This post is based on Andrew's "Setting up Pi Zero OTG - The quick way" and provides detailed before and after steps.
+The following instructions walk you through setting up a Raspberry Pi Zero using an Apple Mac. Check out [Andrew's blog](http://blog.gbaman.info/?p=791) for historical background information. This post is based in part on Andrew's "Setting up Pi Zero OTG - The quick way" and provides detailed before and after steps.
 
 ![](./images/pizero.jpg)
 
@@ -50,20 +50,23 @@ Once complete, eject the microSD card and prepare to insert it into your Pi Zero
 
 ## Connecting to your Pi Zero
 
-These instructions are Mac specific, similar instructions can be found [here](http://www.circuitbasics.com/raspberry-pi-zero-ethernet-gadget/) for machines running Windows machines.
+#### Laptop setup
+The following instructions are Mac specific, however similar instructions can be found [here](http://www.circuitbasics.com/raspberry-pi-zero-ethernet-gadget/) for machines running Windows machines.
 
-
+The first thing we need to do is setup "RNDIS/Ethernet Gadget" networking. So in the Preferences dialog select Network to bring up the Networking dialog. There are steps labelled a,b,c.  First create a new network type (a). That will launch a list of interfaces, select the "RNDIS/Ethernet Gadget" option (b) and finally press the "Apply" button which should not be clickable.
 
 ![](images/pizero-network-02.png)
 
-In the "sharing" dialog we first select the "RNDIS/Ethernet Gadget" option (labelled "a" in the following diagram) and then select "Internet Sharing" on the left (step "b")
+Next we need to access the "sharing" dialog from the Preferences screen.  
 
 ![](images/pizero-network-00.png)
 
+In the "sharing" dialog we first select "RNDIS/Ethernet Gadget" (step "a") and then select the "Internet sharing" option on the left side (step "b").
+ 
 ![](images/pizero-network-01.png)
 
 
-
+#### Boot time!
 
 Insert the MicroSD card into your Pi Zero and attach a micro USB cable to your Pi and your PC.  You'll want to connect to the center microUSB port.  That will power the Pi and boot the new disk image.
 
