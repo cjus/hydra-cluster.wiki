@@ -57,7 +57,7 @@ let intervalID = setInterval(() => {
 process.on('SIGINT', () => {
   clearInterval(intervalID);
   piblaster.setPwm(LED_PIN, 0);
-  setInterval(() => {
+  setTimeout(() => {
     process.exit();
   }, 1000);
 });
@@ -92,7 +92,7 @@ let intervalID = setInterval(() => {
 process.on('SIGINT', () => {
   clearInterval(intervalID);
   piblaster.setPwm(LED_PIN, 0);
-  setInterval(() => {
+  setTimeout(() => {
     process.exit();
   }, 1000);
 });
