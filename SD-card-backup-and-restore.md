@@ -32,7 +32,7 @@ $ diskutil unmountDisk /dev/disk2
 Write the backup onto the disk:
 
 ```shell
-$ sudo dd bs=1m if=2016-09-23-raspbian-jessie-lite.img of=/dev/rdisk2
+$ sudo dd bs=1m if=2016-09-23-raspbian-jessie-lite.img of=/dev/disk2
 ```
 
 ## Checking progress
